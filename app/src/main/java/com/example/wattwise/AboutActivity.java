@@ -33,7 +33,7 @@ public class AboutActivity extends AppCompatActivity {
         // Open GitHub website
         txtWebsite.setOnClickListener(v -> {
 
-            String url = "https://github.com/";
+            String url = "https://github.com/2024239946-ux/WattWise";
 
             Intent intent = new Intent(
                     Intent.ACTION_VIEW,
