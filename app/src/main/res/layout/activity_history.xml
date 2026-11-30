@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F0F6F3"
+    android:padding="24dp"
+    tools:context=".HistoryActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bill History"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#125C48" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View your saved monthly electricity bills."
+        android:textSize="14sp"
+        android:textColor="#54645C"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tap a record to view more details."
+        android:textSize="14sp"
+        android:textColor="#125C48"
+        android:background="#DCEFE5"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp" />
+
+    <ListView
+        android:id="@+id/listViewBills"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#B9DBCB"
+        android:dividerHeight="1dp"
+        android:background="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/txtEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No saved bills yet."
+        android:textSize="16sp"
+        android:textColor="#54645C"
+        android:gravity="center"
+        android:padding="24dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back to Calculator"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#125C48"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

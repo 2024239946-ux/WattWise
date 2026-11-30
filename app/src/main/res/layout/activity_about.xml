@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F6F3"
+    android:fillViewport="true"
+    tools:context=".AboutActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About Application"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#125C48" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Get to know WattWise and its developer."
+            android:textSize="14sp"
+            android:textColor="#54645C"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Developer Information -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#FFFFFF"
+            android:padding="20dp">
+
+            <ImageView
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:src="@drawable/profile"
+                android:scaleType="centerCrop"
+                android:contentDescription="Developer profile picture"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="DEVELOPED BY"
+                android:gravity="center"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="#54645C" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Najla Afifah Binti Mohamed Rashid"
+                android:gravity="center"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#125C48"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student ID: 2024239946"
+                android:gravity="center"
+                android:textSize="15sp"
+                android:textColor="#153F35"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ICT602 - Mobile Technology"
+                android:gravity="center"
+                android:textSize="15sp"
+                android:textColor="#153F35"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Universiti Teknologi MARA (UiTM)"
+                android:gravity="center"
+                android:textSize="14sp"
+                android:textColor="#54645C"
+                android:layout_marginTop="8dp" />
+
+        </LinearLayout>
+
+        <!-- Application Description -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About WattWise"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#125C48"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WattWise is a mobile application designed to estimate monthly electricity bills based on electricity usage and rebate percentage. Users can calculate, save, view, edit and delete their electricity bill records using an offline database."
+            android:textSize="15sp"
+            android:textColor="#153F35"
+            android:lineSpacingExtra="4dp" />
+
+        <!-- User Instructions -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How to Use"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#125C48"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#DCEFE5"
+            android:padding="16dp"
+            android:text="1. Select the billing month.\n\n2. Enter electricity usage between 1 and 1000 kWh.\n\n3. Select a rebate between 0% and 5% using the slider.\n\n4. Press Calculate Bill to view the total charges and final cost.\n\n5. Press Save Record to store the bill.\n\n6. Open Bill History to view saved records.\n\n7. Tap a record to view, edit or delete its information."
+            android:textSize="15sp"
+            android:textColor="#153F35"
+            android:lineSpacingExtra="3dp" />
+
+        <!-- Website -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Website"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#125C48"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/txtWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Visit WattWise on GitHub"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="8dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <!-- Copyright -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 WattWise. All rights reserved."
+            android:gravity="center"
+            android:textSize="12sp"
+            android:textColor="#54645C"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Version 1.0"
+            android:gravity="center"
+            android:textSize="12sp"
+            android:textColor="#54645C"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Calculator"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#125C48" />
+
+    </LinearLayout>
+
+</ScrollView>
